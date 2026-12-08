@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "On-Device AI Models Are Reshaping How We Use Smartphones",
+    "excerpt": "Compact language models running directly on phones are delivering faster, more private assistants without a constant cloud connection.",
+    "content": "A new generation of compact language models is now running entirely on consumer smartphones. Manufacturers say dedicated neural processors have grown powerful enough to handle summarization, translation and photo editing without sending a single byte to a remote server.\n\nPrivacy advocates have welcomed the shift, noting that sensitive data such as messages and health records can stay on the device. Developers, meanwhile, are redesigning apps around instant responses and offline capability, a change many expect to define the next few years of mobile software.",
+    "category": "Technology",
+    "author": "Maya Chen",
+    "publishedAt": "2026-11-18",
+    "image": "https://picsum.photos/seed/ondeviceai/1200/750"
+  },
+  {
+    "id": 2,
+    "title": "Open-Source Chips Gain Ground in Data Centers",
+    "excerpt": "RISC-V processors are moving from hobbyist boards to production servers as cloud providers seek flexibility and lower costs.",
+    "content": "Cloud providers are quietly deploying servers built on open-source RISC-V architecture, attracted by freedom from licensing fees and the ability to customize silicon for specific workloads. Early benchmarks show competitive performance per watt for web serving and storage tasks.\n\nThe ecosystem still faces hurdles, including software maturity and developer tooling. Still, industry analysts say the momentum resembles the early rise of Linux, with a growing community steadily closing the gaps once considered deal-breakers.",
+    "category": "Technology",
+    "author": "Daniel Okafor",
+    "publishedAt": "2026-11-10",
+    "image": "https://picsum.photos/seed/riscvchips/1200/750"
+  },
+  {
+    "id": 3,
+    "title": "Why Passkeys Are Finally Replacing Passwords",
+    "excerpt": "Major platforms now support passwordless sign-in, and adoption is accelerating as people realize it is both easier and safer.",
+    "content": "After years of promises, passkeys are becoming the default way to sign in on many popular services. Instead of memorizing a secret, users authenticate with a fingerprint, face scan or device PIN, while a cryptographic key pair does the heavy lifting behind the scenes.\n\nSecurity researchers point out that passkeys resist phishing because they only work on the legitimate website. As more banks and retailers adopt the standard, the humble password may soon become a legacy fallback.",
+    "category": "Technology",
+    "author": "Sofia Reyes",
+    "publishedAt": "2026-10-29",
+    "image": "https://picsum.photos/seed/passkeys/1200/750"
+  },
+  {
+    "id": 4,
+    "title": "Webb Telescope Spots Earliest Known Spiral Galaxy",
+    "excerpt": "Astronomers have identified a well-formed spiral structure from just a billion years after the Big Bang, challenging galaxy formation models.",
+    "content": "Using infrared observations, astronomers announced the discovery of a surprisingly mature spiral galaxy that existed when the universe was less than a billion years old. Its orderly arms suggest that galaxies could organize themselves far faster than theories predicted.\n\nResearchers say the finding will force a rethink of how gas cools and settles into disks in the early cosmos. Follow-up observations are already scheduled to measure the galaxy's rotation and star-forming activity in greater detail.",
+    "category": "Science",
+    "author": "Dr. Priya Raman",
+    "publishedAt": "2026-11-20",
+    "image": "https://picsum.photos/seed/webbgalaxy/1200/750"
+  },
+  {
+    "id": 5,
+    "title": "Deep-Sea Expedition Catalogs Hundreds of New Species",
+    "excerpt": "A month-long survey of Pacific seamounts revealed corals, sponges and fish never before documented by science.",
+    "content": "Marine biologists returning from a month-long expedition to remote Pacific seamounts report cataloging hundreds of previously unknown species. Remotely operated vehicles filmed glass sponges, ghostly octopuses and coral gardens thriving thousands of meters below the surface.\n\nThe team says the discoveries highlight how little of the deep ocean has been explored. They are calling for stronger protections as interest in seabed mining grows, warning that fragile habitats could vanish before they are even understood.",
+    "category": "Science",
+    "author": "Lucas Meyer",
+    "publishedAt": "2026-11-05",
+    "image": "https://picsum.photos/seed/deepsea/1200/750"
+  },
+  {
+    "id": 6,
+    "title": "Solid-State Batteries Move Closer to Mass Production",
+    "excerpt": "Researchers report a new electrolyte that improves safety and charging speed, bringing longer-range electric vehicles within reach.",
+    "content": "A university-led team has demonstrated a solid electrolyte that conducts ions nearly as well as liquid alternatives while remaining stable over thousands of charge cycles. Prototype cells charged to eighty percent in under fifteen minutes during lab tests.\n\nBecause solid-state designs eliminate flammable liquids, they promise improved safety alongside higher energy density. Several automakers have announced pilot production lines, though experts caution that scaling manufacturing remains the biggest challenge.",
+    "category": "Science",
+    "author": "Dr. Hannah Weiss",
+    "publishedAt": "2026-10-22",
+    "image": "https://picsum.photos/seed/solidstate/1200/750"
+  },
+  {
+    "id": 7,
+    "title": "Sleep Experts Say Consistency Beats Duration",
+    "excerpt": "New research suggests going to bed and waking at regular times may matter more for health than total hours slept.",
+    "content": "A large observational study tracking thousands of adults with wearable devices found that people with regular sleep schedules had lower rates of heart disease and metabolic problems, even when their total sleep time was similar to irregular sleepers.\n\nSpecialists recommend anchoring your wake-up time first, getting morning daylight and keeping evenings dim. Small, steady habits, they say, are more effective than occasional attempts to catch up on lost rest during weekends.",
+    "category": "Health",
+    "author": "Dr. Amara Nwosu",
+    "publishedAt": "2026-11-16",
+    "image": "https://picsum.photos/seed/sleephealth/1200/750"
+  },
+  {
+    "id": 8,
+    "title": "The Rise of Wearable Glucose Monitors for Everyone",
+    "excerpt": "Once reserved for people with diabetes, continuous glucose monitors are now popular among wellness-minded consumers.",
+    "content": "Continuous glucose monitors, small sensors worn on the arm, are moving into the mainstream as over-the-counter versions become available. Users say real-time feedback helps them understand how meals, stress and exercise affect their energy.\n\nDoctors urge caution, noting that normal glucose fluctuations can look alarming without context. They recommend using the data as a learning tool rather than a source of anxiety, and consulting a clinician before making major dietary changes.",
+    "category": "Health",
+    "author": "Elena Petrova",
+    "publishedAt": "2026-11-02",
+    "image": "https://picsum.photos/seed/glucose/1200/750"
+  },
+  {
+    "id": 9,
+    "title": "Walking Meetings Boost Creativity and Mood, Study Finds",
+    "excerpt": "Teams that took their conversations outdoors generated more ideas and reported lower stress than those who stayed at their desks.",
+    "content": "Psychologists compared groups holding brainstorming sessions while walking against those seated in conference rooms. The walkers produced a wider range of ideas and described feeling more energized and less pressured by the end of the session.\n\nThe researchers believe light physical activity increases blood flow to the brain while a change of scenery loosens rigid thinking. Even a ten-minute loop around the block, they suggest, can make a noticeable difference.",
+    "category": "Health",
+    "author": "Marcus Lindqvist",
+    "publishedAt": "2026-10-14",
+    "image": "https://picsum.photos/seed/walkingmeeting/1200/750"
+  },
+  {
+    "id": 10,
+    "title": "Four-Day Work Weeks: What Companies Learned After Two Years",
+    "excerpt": "Firms that shortened the work week report steady productivity and happier staff, though not every industry has adapted easily.",
+    "content": "Two years after a wave of pilot programs, many employers say the four-day work week has delivered stable output and sharply lower turnover. Managers credit tighter meetings and clearer priorities for keeping results on track.\n\nCritics note that customer-facing and shift-based roles struggle to adopt the model without added costs. Most successful companies, analysts say, treat the schedule as an ongoing experiment, adjusting based on team feedback and measurable results.",
+    "category": "Business",
+    "author": "Rachel Thompson",
+    "publishedAt": "2026-11-19",
+    "image": "https://picsum.photos/seed/fourdayweek/1200/750"
+  },
+  {
+    "id": 11,
+    "title": "Small Retailers Turn to Social Commerce to Compete",
+    "excerpt": "Independent shops are using short-form video and live shopping to reach customers that traditional advertising can't afford.",
+    "content": "Independent retailers are increasingly selling directly through social platforms, using short videos and live streams to showcase products and answer questions in real time. Owners say the format builds trust and shortens the path from discovery to purchase.\n\nPlatform fees and shifting algorithms remain a risk, so savvy sellers are building email lists and their own storefronts alongside social channels. The goal, experts advise, is to treat social media as a doorway rather than a permanent home.",
+    "category": "Business",
+    "author": "Omar Haddad",
+    "publishedAt": "2026-11-08",
+    "image": "https://picsum.photos/seed/socialcommerce/1200/750"
+  },
+  {
+    "id": 12,
+    "title": "Green Bonds Hit Record Issuance as Investors Chase Sustainability",
+    "excerpt": "Debt financing for renewable energy and clean infrastructure is surging, but questions about transparency persist.",
+    "content": "Issuance of green bonds reached a new record this year as governments and corporations raised capital for solar farms, grid upgrades and public transit. Institutional investors say demand continues to outpace supply.\n\nWatchdog groups argue that standards for what counts as green remain inconsistent. Regulators in several regions are drafting stricter disclosure rules, which analysts expect will improve confidence and reduce the risk of misleading claims.",
+    "category": "Business",
+    "author": "Isabella Rossi",
+    "publishedAt": "2026-10-25",
+    "image": "https://picsum.photos/seed/greenbonds/1200/750"
+  },
+  {
+    "id": 13,
+    "title": "Minimalism Meets Warmth: The New Direction in Interface Design",
+    "excerpt": "Designers are softening sterile layouts with organic shapes, tactile textures and expressive typography.",
+    "content": "After a decade of flat, uniform interfaces, designers are reintroducing personality through rounded forms, subtle depth and bold type. The new style keeps the clarity of minimalism while adding emotional warmth that helps products feel more human.\n\nDesign leaders caution that decoration should never compromise usability. The most successful teams, they say, test expressive ideas with real users, ensuring that delight supports clear navigation rather than distracting from it.",
+    "category": "Design",
+    "author": "Nina Kowalski",
+    "publishedAt": "2026-11-17",
+    "image": "https://picsum.photos/seed/interfacewarmth/1200/750"
+  },
+  {
+    "id": 14,
+    "title": "Design Systems Are Growing Up: From Style Guides to Living Products",
+    "excerpt": "Mature teams treat their design systems like products, with roadmaps, documentation and dedicated support.",
+    "content": "Design systems have evolved from static style guides into living products maintained by dedicated teams. They offer coded components, accessibility checks and clear contribution guidelines that help designers and engineers ship consistently.\n\nAdoption, however, depends on culture as much as tooling. Teams that involve product squads early, publish changelogs and respond quickly to feedback see far higher usage than those who simply hand down a library and expect compliance.",
+    "category": "Design",
+    "author": "Tomás Alvarez",
+    "publishedAt": "2026-11-01",
+    "image": "https://picsum.photos/seed/designsystems/1200/750"
+  },
+  {
+    "id": 15,
+    "title": "Accessible Design Is Good Design: Lessons from Inclusive Teams",
+    "excerpt": "Building for diverse abilities from the start leads to products that are easier for everyone to use.",
+    "content": "Teams that prioritize accessibility from the first sketch report fewer redesigns and broader audiences. High-contrast text, clear focus states and keyboard-friendly navigation, once seen as special accommodations, are now recognized as hallmarks of quality.\n\nInclusive designers recommend involving people with disabilities in research and testing rather than relying only on automated checkers. Real feedback, they say, uncovers friction that no checklist can predict and builds products that genuinely serve everyone.",
+    "category": "Design",
+    "author": "Layla Hassan",
+    "publishedAt": "2026-10-12",
+    "image": "https://picsum.photos/seed/accessibledesign/1200/750"
+  }
+]
